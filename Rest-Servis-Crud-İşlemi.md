@@ -1,4 +1,4 @@
-Rest servis ile SOLID prensibi göz önünde tutularak oluşturulmuş spring boot projesidir. Bu proje basit bir şekilde ürünleri web servis ile ürün oluşturma,silme, güncelleme ve listeleme işlemlerini solid prensiplerine uygun bir şekilde uygulayan bir projedir.
+Rest servis ile SOLID prensibi göz önünde tutularak oluşturulmuş spring boot projesidir. Bu proje basit bir şekilde ürün oluşturma,silme, güncelleme ve listeleme işlemlerini solid prensiplerine uygun bir şekilde uygulayan bir projedir.
     
 1. Ürün işlemleri için kullanılan web servis
     * GET  isteği ile  /products,/products-name göre ürünlerin listesi verir.
